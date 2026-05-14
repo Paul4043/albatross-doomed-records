@@ -1,0 +1,2 @@
+# albatross-doomed-records
+Vinyl
